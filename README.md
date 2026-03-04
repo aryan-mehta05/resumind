@@ -1,87 +1,37 @@
-# Welcome to React Router!
+# Welcome to Resumind!
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A modern, AI-powered Resume Analyzer that gives you high quality resume reviews based on company name, position applied for, and the job description! You can simply paste the screenshots of the analysis on ChatGPT and have your whole resume refactored to match what the review details! Get job ready in minutes!
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+### What Resumind analyzes for you:
 
-## Features
+> - ATS Score (What percentage chance to you have in clearing ATS systems?)
+> - Resume Score (Overall resume score based on these 4 categories):
+> > 1. Tone & Style
+> > 2. Content
+> > 3. Structure
+> > 4. Skills
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+<a href="https://resumind-athem-7kr5h.puter.site/">
+  <img alt="Chrome" src="./public/icons/google-chrome.png" width="12"> Open in Browser
+</a>
 
-## Getting Started
+## Tech Stack
 
-### Installation
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,docker,npm,nodejs,vite" />
+</p>
 
-Install the dependencies:
+One of the major game-changing tools used for this build was [Puter.js](https://developer.puter.com/)! It's an online serverless OS which not only let's you deploy your websites, but also provides AI via APIs that can be used in your application. That is where my backend is coming from for this project.
 
-```bash
-npm install
-```
+## Application Preview
 
-### Development
+### Home Page
+![Home](./public/images/home.png)
 
-Start the development server with HMR:
+### Upload Page
+![Upload](./public/images/upload.png)
 
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+### Analysis Page
+![Analysis](./public/images/analysis.png)
 
 ---
-
-Built with ❤️ using React Router.
